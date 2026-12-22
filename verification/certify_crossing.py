@@ -209,15 +209,21 @@ def phase_radii(ell, x):
     return branch, diagonal, ramsey
 
 
-def main():
+def gate_interval():
     require(9**79*Q < factorial(79), "Taylor remainder bound too large")
-    ell = Interval(28401967906726093*10**19, 28401967906726094*10**19)
-    print("segment length", ell.show(16))
+    left = 28401967906726093142704569728 * 10**7
+    ell = Interval(left, left + 10**7)
+    print("segment length", ell.show(28))
     for endpoint, sign in ((ell.lo, 1), (ell.hi, -1)):
         point = Interval(endpoint, endpoint)
         diff = terms(1, point)[2]-terms(2, point)[2]
-        print("f1 - f2", diff.show(24))
+        print("f1 - f2", diff.show(32))
         require((sign*diff).lo > 0, "inconclusive gate sign")
+    return ell
+
+
+def main():
+    ell = gate_interval()
     segments = coefficients(ell)
     for numerator, sign in ((16078275018, 1), (16078275020, -1)):
         x = real(numerator)/10**11

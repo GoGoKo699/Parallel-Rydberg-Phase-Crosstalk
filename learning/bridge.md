@@ -47,13 +47,13 @@ The second segment closes the first block. Its conditional phase is $`\pi/2`$. F
 
 For the population contrast, the same relabeling gives $`d(t+T/2)=-d(t)`$ on the first half of the gate, where $`T=4L`$. Its signed area is zero. A constant perturbation coupling to the total Rydberg number gives no first-order conditional phase shift on that pair.
 
-Now start the second pair a time $`\tau`$ later. Use the isolated driven gates as the reference evolution in the interaction representation. Both pairs remain in the calculation. To first order a bond contributes its strength times the integral of the product of the two isolated endpoint populations. The [phase derivation](../science/phase.md) explains how averaging the sixteen return phase errors with parity signs gives, per unit mean bond strength,
+Now start the second pair a time $`\tau`$ later. Use the isolated driven gates as the reference evolution in the interaction representation. Both pairs remain in the calculation. To first order a bond contributes its strength times the integral of the product of the two isolated endpoint populations. The [phase derivation](../science/phase.md) explains how averaging the negatives of the sixteen relative return phases with parity signs gives, per unit mean bond strength,
 
 ```math
 C(\tau)=\frac{1}{16}\int d(t)d(t-\tau)\,dt .
 ```
 
-The contrast is zero outside the gate. At simultaneous starts, two negative values multiply to give a positive contribution just as two positive values do. At a half-gate delay, only half the interval overlaps and the signs are opposite throughout that overlap. Thus $`C(T/2)=-C(0)/2`$, even though the two halves together have zero signed area.
+The factor of one sixteenth comes from averaging over four inputs on each of two pairs. Each atom carries half the signed pair contrast by symmetry. The two factors of one half turn the sum of the four bond strengths into their mean. The contrast is zero outside the gate. At simultaneous starts, two negative values multiply to give a positive contribution just as two positive values do. At a half-gate delay, only half the interval overlaps and the signs are opposite throughout that overlap. Thus $`C(T/2)=-C(0)/2`$, even though the two halves together have zero signed area.
 
 ## Compare three timings
 
@@ -69,4 +69,4 @@ Continuity guarantees a zero somewhere between the first and last rows. The midd
 
 What would the apparatus see? Put one atom in a superposition. For each of the eight strings on the remaining atoms, read the phase of 1 relative to 0, subtract the isolated reference and unwrap near zero. Add the four even-string differences, subtract the four odd-string differences and divide by sixteen. Each difference already accounts for two inputs. Under the [Ramsey protocol](../science/experiment.md) this combination isolates the four-body phase to first order.
 
-The zero above concerns the slope with respect to weak coupling. At a finite coupling the phase can have a residual. The [finite-coupling analysis](../science/finite.md) treats the return phase and the Ramsey signal separately for the phase-only design. Leakage and other phases also affect the full operation. In the simulated echoed example a 10% delay gives lower entanglement infidelity than the delay in the middle row. Timing the two gates therefore requires a choice of performance measure.
+The zero above concerns the slope with respect to weak coupling. At a finite coupling the phase can have a residual. The [finite-coupling analysis](../science/finite.md) treats the return phase and the Ramsey signal separately for the phase-only design. Leakage and other phases also affect the full operation. For four cross bonds of 0.001 times (1, 0.8, 0.7, 1.5) in Rabi units, the simulated echoed gate has entanglement infidelity of 1.144 parts per million at 10% delay and 1.821 at the delay in the middle row. Timing the two gates therefore requires a choice of performance measure.
