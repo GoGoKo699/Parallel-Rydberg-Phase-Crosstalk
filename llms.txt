@@ -1,0 +1,21 @@
+# Parallel Rydberg phase crosstalk
+
+> Two nominally independent CZ gates couple through weak Rydberg interactions. Predict a signed four-atom phase from isolated population traces and test what happens when the gates start at different times.
+
+## Results and scope
+
+- [Overview](README.md) shows the timing curves, two delayed starts, and why a phase zero need not improve fidelity.
+- [Scientific account](science/README.md) identifies the assumptions for each result.
+- [Response](science/phase.md) gives the sign convention, four-bond correlation and area criterion.
+- [Simultaneous gates](science/obstruction.md) distinguishes perfect blockade from finite blockade at constant onset.
+- [Two pulse designs](science/pulses.md) derives CZ closure, a one-atom echo and a phase-only sequence.
+- [Certified crossings](science/finite.md) bounds errors at finite inter-pair coupling. It proves disjoint crossings for the unconditional Ramsey signal and computational return phase.
+- [Experiment](science/experiment.md) explains both quadratures, eight spectator strings and the need to account for leakage and trial spacing.
+
+## Reading and reproduction
+
+- [Study guide](learning/README.md), [textbook bridge](learning/bridge.md) and [milestones](learning/milestones.md) develop the example from a single Rabi oscillation.
+- [Related work](references/README.md) and [bibliography](references/works.bib) separate exposure, detuning, parallel crosstalk and measurement.
+- [Verification](verification/README.md) gives integer certificates, independent numerical propagation, expected values and figure generation.
+
+Use the pulse equations for precision work. The finite-crossing example assumes perfect blockade within each pair. The inputs are model parameters. Hardware performance and priority remain open.
